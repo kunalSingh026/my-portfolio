@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Existing Nav Styles */
+.active-nav .nav-line {
+  width: 48px !important;
+  background-color: black !important;
+}
+.active-nav span {
+  opacity: 1 !important;
+  font-weight: bold;
+}
+
+/* --- AURORA HERO STYLES --- */
+
+.hero-aurora {
+    position: relative;
+    background-color: #E6D4FF; /* Your Lavender Base */
+    overflow: hidden;
+    z-index: 1;
+}
+
+/* Common Blob Styles */
+.blob {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px); /* This makes them look like soft clouds */
+    opacity: 0.6;
+    z-index: -1; /* Behind the text */
+    animation: float 10s infinite alternate ease-in-out;
+}
+
+/* Blob 1: White/Pinkish (Top Left) */
+.blob-1 {
+    width: 500px;
+    height: 500px;
+    background: #cb2ee7;
+    top: -150px;
+    left: -150px;
+    opacity: 0.5;
+}
+
+/* Blob 2: Deep Violet (Bottom Right) */
+.blob-2 {
+    width: 400px;
+    height: 400px;
+    background: #8862f9; /* Violet-400 */
+    bottom: -100px;
+    right: -100px;
+    animation-delay: -2s;
+}
+
+/* Blob 3: Soft Blue (Middle Floating) */
+.blob-3 {
+    width: 350px;
+    height: 350px;
+    background: #1e19a1; /* Blue-300 */
+    top: 30%;
+    right: 20%;
+    opacity: 0.4;
+    animation-delay: -5s;
+}
+
+/* The Floating Animation */
+@keyframes float {
+    0% { transform: translate(0, 0) scale(1); }
+    100% { transform: translate(40px, -40px) scale(1.1); }
+}
+
+body {
+    cursor: none;
+}
+
+a, button {
+    cursor:none;
+}
+
+
+/* ... your existing styles ... */
+
+/* Fades the edges of the marquee container */
+.mask-gradient {
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 10%,
+    black 90%,
+    transparent 100%
+  );
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 10%,
+    black 90%,
+    transparent 100%
+  );
+}
